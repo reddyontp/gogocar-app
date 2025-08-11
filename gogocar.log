@@ -1,0 +1,27 @@
+2025-06-01 15:02:43,206:INFO:test_homescreen:clicked on login button successfully
+2025-06-01 15:02:53,531:INFO:test_homescreen:successfully clicked on dropdownoption
+2025-06-01 15:02:53,532:INFO:test_homescreen: successfully select option from dropdwon list
+2025-06-01 15:03:06,195:INFO:test_homescreen:Successfully selected the drivers from dropdown list
+2025-06-01 15:03:06,195:INFO:test_homescreen:successfully entered the input text in the search field
+2025-06-01 15:03:06,195:INFO:test_homescreen:successfully clear the input text from search input field
+2025-06-01 15:03:56,224:INFO:test_homescreen:successfully clicked on Dispatch option
+2025-06-01 15:03:56,224:INFO:test_homescreen:Successfully booked a ride for customer
+2025-06-01 15:04:20,731:INFO:test_homescreen:successfully clicked on rides button
+2025-06-01 15:06:07,404:INFO:test_homescreen:clicked on login button successfully
+2025-06-01 15:06:17,702:INFO:test_homescreen:successfully clicked on dropdownoption
+2025-06-01 15:06:17,703:INFO:test_homescreen: successfully select option from dropdwon list
+2025-06-01 15:06:30,165:INFO:test_homescreen:Successfully selected the drivers from dropdown list
+2025-06-01 15:06:30,165:INFO:test_homescreen:successfully entered the input text in the search field
+2025-06-01 15:06:30,165:INFO:test_homescreen:successfully clear the input text from search input field
+2025-06-01 15:07:19,736:INFO:test_homescreen:successfully clicked on Dispatch option
+2025-06-01 15:07:19,736:INFO:test_homescreen:Successfully booked a ride for customer
+2025-06-01 15:07:41,188:INFO:test_homescreen:successfully clicked on rides button
+2025-06-01 15:29:35,396:INFO:test_homescreen:clicked on login button successfully
+2025-06-01 15:29:45,662:INFO:test_homescreen:successfully clicked on dropdownoption
+2025-06-01 15:29:45,662:INFO:test_homescreen: successfully select option from dropdwon list
+2025-06-01 15:29:58,173:INFO:test_homescreen:Successfully selected the drivers from dropdown list
+2025-06-01 15:29:58,174:INFO:test_homescreen:successfully entered the input text in the search field
+2025-06-01 15:29:58,174:INFO:test_homescreen:successfully clear the input text from search input field
+2025-06-01 15:30:47,615:INFO:test_homescreen:successfully clicked on Dispatch option
+2025-06-01 15:30:47,616:INFO:test_homescreen:Successfully booked a ride for customer
+2025-06-01 15:31:02,031:INFO:test_homescreen:successfully clicked on rides button
